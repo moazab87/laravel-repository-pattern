@@ -1,6 +1,8 @@
 # Laravel Repository Pattern
 
-A two-endpoint Books API that shows how Laravel injects a repository into an application service. The example uses fictional book data and SQLite.
+A two-endpoint Books API focused on the boundary between application logic and persistence. A Laravel service provider binds the repository contract to an Eloquent adapter, and service tests can substitute that contract with a test double.
+
+For a reusable REST API structure with full CRUD, pagination, and consistent errors, see [Laravel Backend Starter](https://github.com/moazab87/laravel-backend-starter).
 
 ## Features
 
